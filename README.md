@@ -1,5 +1,5 @@
 <div align="center">
-  <h2>👨‍💻 Ingeniería en Ciencias y Sistemas (USAC) | Arquitecto B2B | Cloud & Hardware Hacker</h2>
+  <h2>👨‍💻Estudiante de Ingeniería en Ciencias y Sistemas (USAC) | Arquitecto B2B | Cloud & Hardware Hacker</h2>
 </div>
 
 > A mis 19 años, integro una base académica sólida con una pasión por la tecnología a todos los niveles, desde la nube hasta el silicio. Me especializo en diseñar y construir soluciones B2B completas y eficientes, uniendo el desarrollo de software de alto nivel, la electrónica de bajo nivel y la automatización inteligente.
